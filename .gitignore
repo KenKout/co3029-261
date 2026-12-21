@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+data/assignment-data-mining-261.zip
+/data/local_embeddings/
+/submission.csv
+/.venv-gpu/
+/.venv-setfit/
+/run/
+/models/
+/.env

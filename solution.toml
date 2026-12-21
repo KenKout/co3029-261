@@ -1,0 +1,15 @@
+[stack]
+keep_fraction = 0.60
+ridge_penalty = 150.0
+anchor_weight = 0.40
+max_cpu_weight = 0.20
+family_size_power = 0.50
+calibration_folds = 4
+full_fit_weight = 0.65  # The remaining weight goes to the fold ensemble.
+
+[anchor]
+ridge_penalty = 50.0
+
+[reference]
+archive_sha256 = "c846438dc395ba4162044acae5a6940313a65c6034d538f6629b0aaaabb89e56"
+submission_sha256 = "09d56048f28e9a0577b43af1ddbdada1a28fa64353e70544c78fd9eb65abd580"

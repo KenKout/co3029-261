@@ -1,0 +1,16 @@
+# Python 3.12 with CUDA torch 2.11.0+cu130 was used in the original run.
+setfit==1.2.0
+sentence-transformers==6.3.0
+transformers==5.20.2
+datasets==5.2.0
+accelerate==1.15.0
+evaluate==0.4.6
+huggingface-hub==2.4.0
+tokenizers==0.23.3
+safetensors==0.8.0
+joblib==1.5.3
+threadpoolctl==3.6.0
+numpy==2.1.3
+scipy==1.16.3
+scikit-learn==1.6.1
+pandas

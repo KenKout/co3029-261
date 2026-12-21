@@ -1,0 +1,10 @@
+# Install CUDA PyTorch for your GPU before installing these libraries.
+pandas
+scipy
+scikit-learn
+sentence-transformers==6.3.0
+transformers==5.20.2
+accelerate==1.15.0
+bitsandbytes
+peft
+kagglehub
